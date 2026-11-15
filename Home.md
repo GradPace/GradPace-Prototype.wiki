@@ -7,10 +7,10 @@ The prototype is a working version focused on entry-level software engineering r
 ## Table of Contents
 
 **Processes**
-- [[Process: Account Registration and Login|Processes/Account-Registration-and-Login]]
+- [[Process: Account Registration and Login|Account-Registration-and-Login]]
 
 **Interfaces**
-- [[Interface: Student Dashboard|Interfaces/Student-Dashboard]]
+- [[Interface: Student Dashboard|Student-Dashboard]]
 
 **Tasks**
 - _To be added_

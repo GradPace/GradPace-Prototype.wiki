@@ -1,10 +1,10 @@
 [[Home]]
 
 **Processes**
-- [[Account Registration and Login|Processes/Account-Registration-and-Login]]
+- [[Account Registration and Login|Account-Registration-and-Login]]
 
 **Interfaces**
-- [[Student Dashboard|Interfaces/Student-Dashboard]]
+- [[Student Dashboard|Student-Dashboard]]
 
 **Tasks**
 - _To be added_
