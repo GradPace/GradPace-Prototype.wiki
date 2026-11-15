@@ -3,7 +3,7 @@
 **Processes**
 - [[Account Registration and Login|Account-Registration-and-Login]]
 - [[Converting to Alumni|Converting-to-Alumni]]
-- [[Student Profile Conversion|Student-Profile-Conversion]]
+- [[Student Profile Completion|Student-Profile-Completion]]
 
 **Interfaces**
 - [[Student Dashboard|Student-Dashboard]]
