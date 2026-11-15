@@ -1,1 +1,3 @@
-Welcome to the GradPace Wiki. You can find information on how to interact with the GradPace system here.
+GradPace is a web-based career readiness platform built by Team Copper. It connects a student’s academic progress to what employers expect. Current tools only solve parts of the problem, and GradPace brings them together. It builds a personalized career roadmap, finds skill gaps early, benchmarks students against target roles, and recommends local networking events. Alumni surveys keep its guidance current.
+
+The prototype is a working version focused on entry-level software engineering roles. It uses a React frontend, a Django backend and the Claude API. Students can create an account, enter their academic and professional details, view a roadmap, see a checklist of missing skills, and browse simulated local events. Alumni can complete a survey, and the results show up on a summary dashboard.
