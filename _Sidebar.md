@@ -6,6 +6,7 @@
 
 **Interfaces**
 - [[Student Dashboard|Student-Dashboard]]
+- [[Alumni Survey|Alumni-Survey]]
 
 **Tasks**
 - _To be added_
