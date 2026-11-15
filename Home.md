@@ -12,7 +12,7 @@ The prototype is a working version focused on entry-level software engineering r
 
 **Interfaces**
 - [[Interface: Student Dashboard|Student-Dashboard]]
-- [[Interface: Alumni Survey]]
+- [[Interface: Alumni Survey|Alumni-Survey]]
 
 **Tasks**
 - _To be added_
