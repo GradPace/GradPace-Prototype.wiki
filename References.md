@@ -1,3 +1,5 @@
+**Authors**: Nate
+
 IEEE Recommended Practice for Software Requirements Specifications, IEEE Std 830- 1998, Oct. 1998.
 
 E. Brown, “New survey reveals traditional undergraduate education is not preparing students for the workforce,” Hult International Business School, Jan. 21, 2025. [Online]. Available: https://www.hult.edu/blog/wi_skills_survey/

@@ -1,3 +1,5 @@
+**Authors**: Steve, Nate
+
 Alumni: Graduates of a university who use GradPace to complete industry surveys and share
 insight on current skills and hiring trends.
 
@@ -9,8 +11,6 @@ processing.
 Career Readiness: A measure of how prepared a student is to enter a specific career based on skills, experience, and qualifications.
 
 Career Roadmap: A structured, visual plan that outlines a student’s progress, goals, and required steps toward a specific career path.
-
-Claude API: Anthropic’s programming interface used by GradPace to send structured prompts to a large language model and receive generated analysis and recommendations.
 
 Cloud Computing: The use of remote servers on the internet to store data and run applications instead of a local computer.
 
@@ -36,7 +36,7 @@ Gap Detection (Early-Warning System): A feature that identifies missing skills, 
 
 Google Maps API: Google’s location service interface used to determine proximity between a user and nearby events or opportunities.
 
-GPAI (GradPace AI): The AI-processing component of the GradPace application layer that prepares student data, calls the Claude API, and interprets the results.
+GP<sup>AI</sup> (GradPace AI): GradPace’s locally hosted AI model (Gemma 4 E2B, served via llama.cpp). It reads each event’s title and description and returns the skills the event covers, which the system matches against students’ skill gaps. Student data is not sent to third-party AI services.
 
 IEEE (Institute of Electrical and Electronics Engineers): A professional organization that publishes technical standards, including the IEEE 830-1998 standard for software requirements specifications.
 
