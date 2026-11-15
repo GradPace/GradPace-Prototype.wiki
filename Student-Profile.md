@@ -1,3 +1,3 @@
-**Authors: Aaron**
+**Authors:** Aaron
 
 TODO
