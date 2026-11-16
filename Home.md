@@ -22,6 +22,7 @@ The prototype is a working version focused on entry-level software engineering r
 - [[Interface: Landing Page|Landing-Page]]
 
 **Tasks**
+- [[Task: Adding Skills and Proficiency Levels|Adding-Skills-and-Proficiency-Levels]]
 - [[Task: Choosing a Target Role|Choosing-a-Target-Role]]
 - [[Task: Viewing Your Readiness Score|Viewing-Your-Readiness-Score]]
 - [[Task: Reviewing Skill Gaps|Reviewing-Skill-Gaps]]
