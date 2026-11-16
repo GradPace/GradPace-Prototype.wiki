@@ -1,4 +1,4 @@
-**Authors**: Steve, Nate, Aaron, Dawson
+**Authors**: Steve, Nate, Aaron, Dawson, James
 
 GradPace is a web-based career readiness platform built by Team Copper. It connects a student’s academic progress to what employers expect. Current tools only solve parts of the problem, and GradPace brings them together. It builds a personalized career roadmap, finds skill gaps early, benchmarks students against target roles, and recommends local networking events. Alumni surveys keep its guidance current.
 
