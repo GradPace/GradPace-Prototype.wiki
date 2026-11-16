@@ -11,7 +11,7 @@ The prototype is a working version focused on entry-level software engineering r
 - [[Process: Career Readiness Benchmarking|Career-Readiness-Benchmarking]]
 - [[Process: Converting to Alumni|Converting-to-Alumni]]
 - [[Process: Student Profile Completion|Student-Profile-Completion]]
-- [[Alumni Data Aggregation|Alumni-Data-Aggregation]]
+- [[Process: Alumni Data Aggregation|Alumni-Data-Aggregation]]
 
 **Interfaces**
 - [[Interface: Student Dashboard|Student-Dashboard]]
@@ -28,8 +28,8 @@ The prototype is a working version focused on entry-level software engineering r
 - [[Task: Viewing Your Readiness Score|Viewing-Your-Readiness-Score]]
 - [[Task: Reviewing Skill Gaps|Reviewing-Skill-Gaps]]
 - [[Task: Finding a Local Event|Finding-a-Local-Event]]
-- [[Submitting the Alumni Survey|Submitting-the-Alumni-Survey]]
-- [[Updating Account Settings|Updating-Account-Settings]]
+- [[Task: Submitting the Alumni Survey|Submitting-the-Alumni-Survey]]
+- [[Task: Updating Account Settings|Updating-Account-Settings]]
 
 **Reference**
 - [[Glossary & Definitions|Glossary-&-Definitions]]
