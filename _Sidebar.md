@@ -2,6 +2,7 @@
 
 **Processes**
 - [[Account Registration and Login|Account-Registration-and-Login]]
+- [[Career Readiness Benchmarking|Career-Readiness-Benchmarking]]
 - [[Converting to Alumni|Converting-to-Alumni]]
 - [[Student Profile Completion|Student-Profile-Completion]]
 
@@ -15,6 +16,7 @@
 - [[Landing Page|Landing-Page]]
 
 **Tasks**
+- [[Adding Skills and Proficiency Levels|Adding-Skills-and-Proficiency-Levels]]
 - [[Choosing a Target Role|Choosing-a-Target-Role]]
 - [[Viewing Your Readiness Score|Viewing-Your-Readiness-Score]]
 - [[Reviewing Skill Gaps|Reviewing-Skill-Gaps]]
