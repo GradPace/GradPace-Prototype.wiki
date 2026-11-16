@@ -8,6 +8,7 @@ The prototype is a working version focused on entry-level software engineering r
 
 **Processes**
 - [[Process: Account Registration and Login|Account-Registration-and-Login]]
+- [[Process: Career Readiness Benchmarking|Career-Readiness-Benchmarking]]
 - [[Process: Converting to Alumni|Converting-to-Alumni]]
 - [[Process: Student Profile Completion|Student-Profile-Completion]]
 
