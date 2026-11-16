@@ -1,4 +1,4 @@
-**Authors**: Steve, Nate
+**Authors**: Steve, Nate, James
 
 Alumni: Graduates of a university who use GradPace to complete industry surveys and share
 insight on current skills and hiring trends.
@@ -42,6 +42,8 @@ IEEE (Institute of Electrical and Electronics Engineers): A professional organiz
 
 Industry Readiness Benchmarking: The process of comparing a student’s profile against expected skills and qualifications for specific careers.
 
+Job Benchmark: The list of desired skills for entry-level roles in a given field, found based on how frequently they are mentioned in job postings. 
+
 Location-Based Event Recommendations: Suggestions for nearby internships, networking events, or career opportunities based on user location.
 
 MFCD (Major Functional Component Diagram): A diagram showing the major hardware and software components of a system and how they interact.
@@ -52,13 +54,19 @@ PostgreSQL: An open-source relational database management system used for the Gr
 
 Professional Data Input: User-provided information such as coursework, projects, internships, and certifications used to build a profile.
 
+Proficiency Level: The level at which a student believes they are experienced in a certain skill, rated from Beginner to Expert. Higher proficiencies have a larger effect on their readiness score.
+
 Prototype: A limited, working version of GradPace built to demonstrate and validate core functionality before the real world product is developed.
 
 React: A JavaScript library for building component-based user interfaces, used for the GradPace frontend.
 
+Readiness Score: A 0-100 score meant to visualize how close a student is to the skill benchmark based on a job they target. Higher scores mean the student is an optimal candidate for the role, while lower scores mean there is work to be done.
+
 REST (Representational State Transfer): An architectural style for web services in which clients and servers exchange resources over standard HTTP methods.
 
 RWP (Real World Product): The complete, production-ready version of GradPace as envisioned beyond the scope of the prototype. 
+
+Skill Gap: Skills that are frequently desired based on job postings for a certain role have a high relevance for that role. A student that has no experience, or little experience with this skill has a skill "gap", which refers to the skills that need to be acquired to become an optimal candidate.
 
 SRS (Software Requirements Specification): A document that describes the functional and non-functional requirements of a software system.
 
@@ -68,6 +76,8 @@ System Administrator: A role responsible for managing the platform, maintaining 
 
 Tailwind CSS: A utility-first CSS framework used to style the GradPace user interface. Token (AI): A small unit of text processed by an AI model, such as a word, part of a word, or
 punctuation.
+
+Target Role: GradPace benchmark data is acquired over many job postings, where the skills are counted and given relevance scores based on the type of role the job is. A student picks a target role as they sign up for the platform based on what they want to do after graduation, and their profile is referenced against the benchmark for that target role, providing the readiness score.
 
 TypeScript: A typed superset of JavaScript used to write the GradPace frontend.
 
