@@ -1,4 +1,4 @@
-**Authors**: Steve, Nate, Aaron
+**Authors**: Steve, Nate, Aaron, Dawson
 
 GradPace is a web-based career readiness platform built by Team Copper. It connects a student’s academic progress to what employers expect. Current tools only solve parts of the problem, and GradPace brings them together. It builds a personalized career roadmap, finds skill gaps early, benchmarks students against target roles, and recommends local networking events. Alumni surveys keep its guidance current.
 
@@ -15,9 +15,16 @@ The prototype is a working version focused on entry-level software engineering r
 - [[Interface: Student Dashboard|Student-Dashboard]]
 - [[Interface: Alumni Survey|Alumni-Survey]]
 - [[Interface: Student Profile|Student-Profile]]
+- [[Interface: Admin Dashboard|Admin-Dashboard]]
+- [[Interface: Local Events|Local-Events]]
+- [[Interface: Login Page|Login-Page]]
+- [[Interface: Landing Page|Landing-Page]]
 
 **Tasks**
-- _To be added_
+- [[Task: Choosing a Target Role|Choosing-a-Target-Role]]
+- [[Task: Viewing Your Readiness Score|Viewing-Your-Readiness-Score]]
+- [[Task: Reviewing Skill Gaps|Reviewing-Skill-Gaps]]
+- [[Task: Finding a Local Event|Finding-a-Local-Event]]
 
 **Reference**
 - [[Glossary & Definitions|Glossary-&-Definitions]]

@@ -9,9 +9,16 @@
 - [[Student Dashboard|Student-Dashboard]]
 - [[Alumni Survey|Alumni-Survey]]
 - [[Student Profile|Student-Profile]]
+- [[Admin Dashboard|Admin-Dashboard]]
+- [[Local Events|Local-Events]]
+- [[Login Page|Login-Page]]
+- [[Landing Page|Landing-Page]]
 
 **Tasks**
-- _To be added_
+- [[Choosing a Target Role|Choosing-a-Target-Role]]
+- [[Viewing Your Readiness Score|Viewing-Your-Readiness-Score]]
+- [[Reviewing Skill Gaps|Reviewing-Skill-Gaps]]
+- [[Finding a Local Event|Finding-a-Local-Event]]
 
 **Reference**
 - [[Glossary & Definitions|Glossary-&-Definitions]]
