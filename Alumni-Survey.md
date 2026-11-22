@@ -8,7 +8,7 @@ The **Alumni Survey** asks GradPace alumni about life after graduation: your job
 
 ## Before you start
 
-- You need an **alumni account**. If you've graduated but your account is still a student account, convert it first (see *Converting Your Account to Alumni*|Converting-to-Alumni).
+- You need an **alumni account**. If you've graduated but your account is still a student account, convert it first (see [Converting to Alumni](Converting-to-Alumni)).
 - **You can only submit the survey once**, and you can't change your answers afterward. Take your time.
 - **Every question is required.** You'll need to answer all of them before you can submit.
 - It takes about **5 minutes**.
