@@ -35,3 +35,12 @@ View your skill breakdown
 2.  A pop-up titled “Skill breakdown” opens. It shows your total skill points and one bar per skill area.
 3.  Under each bar, read your best tool in that area and your level: Learning, Practicing, or Project ready. Areas with no tool show “Not started.” Only your best tool in each area counts.
 4.  To close the pop-up, select ×, press Escape, or click outside it.
+
+Update your skills and courses
+1.  In the Career readiness card, select Update skills & courses.
+2.  GradPace opens the page where you edit your profile.
+3.  When you return to your Student Profile, your score is recalculated from what you saved.
+
+Current prototype limitations
+• The readiness score is a demo. It is measured only against Software Developer job postings, and the score bands may change.
+• Readiness over time has no data yet. The card shows “Score history isn’t tracked yet.”
