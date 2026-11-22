@@ -26,7 +26,7 @@ Log in to GradPace with your email and password.
 
 ### Step 2: Open Account Settings
 
-Open the **Account Settings** page.
+Open the [Account Settings](Account-Settings) page.
 
 *[Figure 2: How to get to the Account Settings page.]*
 
