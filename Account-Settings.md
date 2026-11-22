@@ -5,9 +5,9 @@
 > **Note:** This page is planned and not yet available in the GradPace prototype. The steps below describe how it will work once it's built. Screenshots will be added at that point.
 
 The **Account Settings** page is where you manage your GradPace account. From here you can:
-- [View and change your subscription plan](#your-subscription-plan),
-- [Convert your account to alumni](#converting-to-alumni) after you graduate,
-- [Permanently delete your account](#deleting-your-account).
+- [View and change your subscription plan](#your-subscription-plan)
+- [Convert your account to alumni](#converting-to-alumni) after you graduate
+- [Permanently delete your account](#deleting-your-account)
 
 ## Opening Account Settings
 
