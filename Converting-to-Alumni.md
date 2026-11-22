@@ -58,7 +58,7 @@ Your account is now an alumni account. Your **Profile** page shows your graduati
 
 ## What's next: the Alumni Survey
 
-Now that you're an alum, you can take the **Alumni Survey**. It asks about your current job, the skills you use most, and how well GradPace prepared you. You can only submit the survey once, so take your time with your answers.
+Now that you're an alum, you can take the [Alumni Survey](Alumni-Survey). It asks about your current job, the skills you use most, and how well GradPace prepared you. You can only submit the survey once, so take your time with your answers.
 
 ## Troubleshooting
 
