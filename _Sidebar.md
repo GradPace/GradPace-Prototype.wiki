@@ -4,7 +4,6 @@
 - [[Account Registration and Login|Account-Registration-and-Login]]
 - [[Career Readiness Benchmarking|Career-Readiness-Benchmarking]]
 - [[Converting to Alumni|Converting-to-Alumni]]
-- [[Student Profile Completion|Student-Profile-Completion]]
 - [[Alumni Data Aggregation|Alumni-Data-Aggregation]]
 
 **Interfaces**
