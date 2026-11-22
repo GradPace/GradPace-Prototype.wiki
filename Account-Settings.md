@@ -1,4 +1,4 @@
-**Authors:* Aaron
+**Authors:** Aaron
 
 # Managing Your Account Settings
 
