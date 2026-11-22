@@ -21,6 +21,7 @@ The prototype is a working version focused on entry-level software engineering r
 - [[Interface: Local Events|Local-Events]]
 - [[Interface: Login Page|Login-Page]]
 - [[Interface: Landing Page|Landing-Page]]
+- [[Interface: Account Settings|Account-Settings]]
 
 **Tasks**
 - [[Task: Adding Skills and Proficiency Levels|Adding-Skills-and-Proficiency-Levels]]
