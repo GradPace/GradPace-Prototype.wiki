@@ -10,4 +10,28 @@ The Student Profile shows your academic details, profile completeness, and caree
 - Go to /profile. While your details load, the page shows “Loading...”.
 
 ### Using Student Profile
+The page has a header and three cards.
 
+Header. Shows “Welcome back, [first name]” and when your profile was last updated, Your avatar, full name, and the label Student appear on the right. Names are capitalized for you.
+
+[Figure 1 — Full Student Profile page]
+Under student profile card, the student name is displayed with the student's ID.
+Three lines of details, each with a small icon in front:
+A graduation-cap style icon, then your university
+A book icon, then your major
+A location pin icon, then your location. If you never entered one, it shows a dash (—).
+
+[Figure 2 — Career readiness card]
+Score ring. Shows your score out of 100, with the ring filled to match. While the score loads, the card shows “Calculating...”. If no score is available, the ring shows “—” and “not yet scored.”
+Label. The tag beside the card title names your band. It reads “Not calculated” when there is no score.
+
+85-100 Career ready
+60-84  Building momentum
+30-59  Getting started  
+0-29   Just beginning
+
+View your skill breakdown
+1.  In the Career readiness card, select View skill breakdown.
+2.  A pop-up titled “Skill breakdown” opens. It shows your total skill points and one bar per skill area.
+3.  Under each bar, read your best tool in that area and your level: Learning, Practicing, or Project ready. Areas with no tool show “Not started.” Only your best tool in each area counts.
+4.  To close the pop-up, select ×, press Escape, or click outside it.
