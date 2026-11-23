@@ -50,13 +50,3 @@ How to view and update your personal account information, manage your password, 
 | A password error appears (e.g., missing uppercase letter or special character). | Make sure your new password is 8–64 characters long and includes at least 1 uppercase letter, 1 number, and 1 character from `!@#$%^&*`, with no sequences like `1234`. |
 | I don't see the **Convert to Alumni** button. | The button is planned for a future release and is not yet in the prototype UI. Once built, it will only appear on student accounts that have not yet converted. |
 | I was logged out while editing my settings. | Prototype login tokens expire after about **60 minutes**. Log back in via the [[Login Page|Login-Page]] and re-enter your changes. |
-
-## Behind the scenes
-For developers working on the prototype, account data and password changes interact with these authentication endpoints:
-
-| Endpoint | What it does |
-| :--- | :--- |
-| `GET /api/auth/me/` | Retrieves the logged-in user's details, including name, email, role, and email verification status. |
-| `POST /api/auth/password/change/` | Changes the password of a logged-in user on the server (backend endpoint exists; frontend UI is planned). |
-| `POST /api/auth/password/reset/` | Sends a 10-minute password reset link to the user's email address (limited to 5 requests per hour). |
-| `POST /api/auth/logout/` | Invalidates the user's refresh token and clears the browser session. |
