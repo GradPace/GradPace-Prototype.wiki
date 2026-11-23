@@ -70,7 +70,7 @@ Enter your **Email** and **Password**, then wait for the Cloudflare box to say *
 
 *Figure 3: The login page.*
 
-> **Type your email exactly as you did when you signed up.** At the moment the part before the **@** is case-sensitive when you log in, so `Ada.L@example.com` and `ada.l@example.com` are treated as different. Registration, by contrast, ignores capitals when it checks whether an email is already taken.
+> **Capital letters in your email don't matter.** `Ada.L@example.com`, `ada.l@example.com` and `ADA.L@EXAMPLE.COM` all log in to the same account. The same is true at sign-up, where an email that differs only by capitals counts as already taken.
 
 ### Step 3: Click Log in
 
@@ -105,7 +105,7 @@ Section 3 of the product specification describes registration (3.1.1.1.1, 3.1.2.
 | **FR-3.1.2.1.1-05** After sign-up, log the user in and send them to the Student Profile. | Done: you are logged in and sent to profile setup, where the Student Profile is created. |
 | **FR-3.1.2.1.1-06, -07** Send a verification email with a single-use link, and mark the account verified when it is opened. | **Not built.** No email is sent and accounts are not marked verified. |
 | **3.1.1.1.2** The login form has Email, Password and a Login button. | The same, plus the human check. |
-| **FR-3.1.2.1.2-01** A login is rejected when the email or password doesn't match, ignoring capitals in the email. | Rejected when they don't match, but capitals in the email are **not** ignored yet (see the note under Logging in). |
+| **FR-3.1.2.1.2-01** A login is rejected when the email or password doesn't match, ignoring capitals in the email. | Done. Capitals in the email are ignored. |
 | **FR-3.1.2.1.2-02** The message is *"Invalid email or password"*, without saying which was wrong. | It doesn't say which was wrong, but the wording is *"No active account found with the given credentials."* |
 | **FR-3.1.2.1.2-03** A deactivated account is rejected. | Done. |
 | **FR-3.1.2.1.2-04** A student goes to the Student Dashboard and an administrator to the Admin Dashboard. | After login you go to your Profile (or profile setup). There is no separate dashboard or administrator page in the prototype yet, so the Profile page is the student's main page. |
@@ -121,7 +121,7 @@ Section 3 of the product specification describes registration (3.1.1.1.1, 3.1.2.
 |---|---|
 | The **Sign up** or **Log in** button is greyed out. | The human check hasn't finished. Wait for it to say **Success!** If it never does, refresh the page, or turn off a browser extension that blocks it. |
 | *"A user with that email already exists."* | You already have an account with that email, in any combination of capitals. [Log in](#logging-in) instead. |
-| *"No active account found with the given credentials."* | The email or password is wrong, or the account is deactivated. Check that you typed the email exactly as you did at sign-up. |
+| *"No active account found with the given credentials."* | The email or password is wrong, or the account is deactivated. Check both, and remember that the password is case-sensitive even though the email is not. |
 | *"Request was throttled. Expected available in 60 seconds."* | You tried too many times in a minute. Wait a minute and try again. |
 | *"Passwords do not match."* | The two password boxes are different. Retype both. |
 | A password message appears (for example, *"This password must contain at least 1 uppercase letter."*). | Fix the rule it names. See [Password rules](#password-rules). Several messages can appear at once. |
