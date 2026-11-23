@@ -3,7 +3,7 @@
 Alumni: Graduates of a university who use GradPace to complete industry surveys and share
 insight on current skills and hiring trends.
 
-API:(Application Programming Interface): A set of rules that allow different software applications to communicate and exchange data with each other.
+API (Application Programming Interface): A set of rules that allow different software applications to communicate and exchange data with each other.
 
 Authentication: The process of verifying a user’s identity before allowing access to a system. Backend: The server-side part of a website or application that handles logic, databases, and data
 processing.
