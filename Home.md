@@ -13,7 +13,6 @@ The prototype is a working version focused on entry-level software engineering r
 - [[Process: Alumni Data Aggregation|Alumni-Data-Aggregation]]
 
 **Interfaces**
-- [[Interface: Student Dashboard|Student-Dashboard]]
 - [[Interface: Alumni Survey|Alumni-Survey]]
 - [[Interface: Student Profile|Student-Profile]]
 - [[Interface: Admin Dashboard|Admin-Dashboard]]
